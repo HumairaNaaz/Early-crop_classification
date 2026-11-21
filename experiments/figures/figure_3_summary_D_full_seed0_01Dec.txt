@@ -1,0 +1,10 @@
+Run: D_full, seed 0, date: 1 December 2023
+Geometry file: geometry_2023/2023_test_fields.shp (CRS EPSG:32631)
+Prediction file: runs_v2\runs_v2\D_full_seed0\predictions\2023_01Dec.csv.gz
+Fields in shapefile: 137,055
+Fields in prediction file: 137,055
+Matched: 137,055
+In shapefile only (grey): 0
+In predictions only (not drawn): 0
+Correct: 117,727 | Incorrect: 19,328 | accuracy on matched: 0.8590
+Maps use the same extent and the same field set; polygons are rasterized in the PDF.

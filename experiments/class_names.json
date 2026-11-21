@@ -1,0 +1,23 @@
+{
+  "source": "Class names (Catalan) from Ishu's class table; model index = value in class_mapping.json (keys 10, 11, 17 = Altres extensius, Arros, Cebes are not used by the model). English labels are translations added for the figure legend; please confirm them with Ishu before submission.",
+  "classes": {
+    "0":  {"ca": "Panís",              "en": "Maize"},
+    "1":  {"ca": "Cereals d'hivern",   "en": "Winter cereals"},
+    "2":  {"ca": "Colza",              "en": "Rapeseed"},
+    "3":  {"ca": "Alfals",             "en": "Alfalfa"},
+    "4":  {"ca": "Gira-sol",           "en": "Sunflower"},
+    "5":  {"ca": "Sorgo",              "en": "Sorghum"},
+    "6":  {"ca": "Soja",               "en": "Soybean"},
+    "7":  {"ca": "Horta",              "en": "Vegetables"},
+    "8":  {"ca": "Guaret",             "en": "Fallow"},
+    "9":  {"ca": "Cultius permanents", "en": "Permanent crops"},
+    "10": {"ca": "Oliverar",           "en": "Olive grove"},
+    "11": {"ca": "Vinya",              "en": "Vineyard"},
+    "12": {"ca": "Ray-grass festuca",  "en": "Ryegrass / fescue"},
+    "13": {"ca": "Veça",               "en": "Vetch"},
+    "14": {"ca": "Protaginoses",       "en": "Protein crops"},
+    "15": {"ca": "Vivers",             "en": "Nurseries"},
+    "16": {"ca": "Dc panís",           "en": "Double-crop maize"},
+    "17": {"ca": "Dc gira-sol",        "en": "Double-crop sunflower"}
+  }
+}
